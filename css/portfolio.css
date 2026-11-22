@@ -244,9 +244,10 @@ svg { display: block; }
 }
 .whoami { display: flex; align-items: center; gap: 10px; color: var(--tx-dim); letter-spacing: 0.2em; font-size: 12px; margin-bottom: 14px; }
 .hero-copy { container-type: inline-size; min-width: 0; }
-.name { font: 400 clamp(2.4rem, 3.6vw, 5rem)/0.92 var(--f-disp); font-size: min(5.4rem, 13.2cqw); text-transform: uppercase; letter-spacing: 0.01em; margin-bottom: 22px; }
+.name { font: 400 clamp(2.4rem, 3.6vw, 5rem)/0.92 var(--f-disp); font-size: min(5.4rem, 13.2cqw); text-transform: uppercase; letter-spacing: 0.01em; margin-bottom: 8px; }
 .name .n1 { display: block; color: #fff; }
 .name .n2 { display: block; color: var(--g); text-shadow: 0 6px 28px rgba(38, 232, 132, 0.3); }
+.name-alias { color: var(--tx-mute); font-size: 11px; letter-spacing: 0.12em; margin-bottom: 14px; }
 .roles { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; font-size: 13.5px; font-weight: 500; letter-spacing: 0.08em; margin-bottom: 18px; }
 .roles em { font-style: normal; color: var(--g); }
 .blurb { max-width: 46ch; color: var(--tx-dim); font-size: 13px; line-height: 1.75; margin-bottom: 26px; }
